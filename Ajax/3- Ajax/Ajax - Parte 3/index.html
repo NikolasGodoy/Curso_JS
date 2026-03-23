@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seleção de Elementos</title>
+</head>
+<body>
+
+
+    <div id="meuElemento">Olá, Mundo!</div>
+
+
+    <script>
+        // Seleção por ID
+        let elementoPorId = document.getElementById("meuElemento");
+        console.log(elementoPorId.textContent); // Saída: Olá, Mundo!
+    </script>
+
+
+</body>
+</html>
+
+
+
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seleção de Elementos</title>
+</head>
+
+
+<body>
+
+
+    <p class="paragrafo">Este é um parágrafo.</p>
+    <p class="paragrafo">Este é outro parágrafo.</p>
+
+
+    <script>
+        // Seleção por classe
+        let elementosPorClasse = document.getElementsByClassName("paragrafo");
+        for (let i = 0; i < elementosPorClasse.length; i++) {
+            console.log(elementosPorClasse[i].textContent);
+        }
+        // Saída:
+        // Este é um parágrafo.
+        // Este é outro parágrafo.
+    </script>
+
+
+</body>
+</html>
+
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manipulação de Conteúdo</title>
+</head>
+<body>
+
+
+    <div id="meuElemento">Olá, Mundo!</div>
+
+
+    <script>
+        // Modificando conteúdo
+        let elemento = document.getElementById("meuElemento");
+        elemento.textContent = "Novo conteúdo!";
+    </script>
+
+
+</body>
+</html>
+
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manipulação de Estilos</title>
+</head>
+<body>
+
+
+    <p id="paragrafoEstilizado">Este é um parágrafo estilizado.</p>
+
+
+    <script>
+       
+        let paragrafo = document.getElementById("paragrafoEstilizado");
+       
+       
+        console.log(paragrafo.textContent);
+       
+       
+        paragrafo.style.color = "red";
+        paragrafo.style.fontSize = "40px";
+        paragrafo.style.backgroundColor = "green";
+    </script>
+
+
+</body>
+</html>
+
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eventos</title>
+</head>
+<body>
+
+
+    <button id="meuBotao">Clique-me</button>
+    <div id="div">Você clicou no botão!</div>
+
+
+    <script>
+        let var_div = document.getElementById("div");
+        var_div.hidden = true
+
+
+        // Adicionando um evento de clique
+        let botao = document.getElementById("meuBotao");
+        botao.addEventListener("click", function() {
+            alert("Botão clicado!");
+
+
+            var_div.hadden = false
+        });
+    </script>
+
+
+</body>
+</html>
+
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manipulação de Eventos</title>
+</head>
+<body>
+
+
+    <input type="text" id="meuInput" placeholder="Digite algo...">
+    <p id="mensagem">Aguardando você digitar...</p>
+
+
+    <script>
+        let input = document.getElementById("meuInput");
+        let mensagem = document.getElementById("mensagem");
+
+
+       
+        input.addEventListener("input", function() {
+            mensagem.textContent = "Digitando agora: " + input.value;
+            mensagem.style.color = "blue";
+        });
+
+
+       
+        input.addEventListener("blur", function() {
+            mensagem.textContent = "Você saiu do campo. Valor final: " + input.value;
+            mensagem.style.color = "green";
+        });
+
+
+       
+       
+    </script>
+
+
+</body>
+</html>

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+    <title>Seleção de Elementos</title>
+</head>
+<body>
+
+    <p>Parágrafo 1</p>
+    <p>Parágrafo 2</p>
+
+    <script>
+        // Selecionar todos os parágrafos
+        var paragrafos = $("p");
+        console.log(paragrafos);
+    </script>
+
+    <div id="minhaDiv">Conteúdo da Div</div>
+
+<script>
+    // Selecionar elemento por ID
+    var minhaDiv = $("#minhaDiv");
+    console.log(minhaDiv);
+</script>
+<p class="destaque">Texto destacado</p>
+
+<script>
+    // Selecionar elementos por classe
+    var elementosDestaque = $(".destaque");
+    console.log(elementosDestaque);
+</script>
+
+<p id="meuParagrafo">Texto Original</p>
+
+<script>
+    // Modificar texto do parágrafo
+    $("#meuParagrafo").text("Novo Texto");
+</script>
+
+<div id="minhaDiv">Conteúdo da Div</div>
+
+<script>
+    // Adicionar classe
+    $("#minhaDiv").addClass("destaque");
+
+    // Remover classe
+    $("#minhaDiv").removeClass("destaque");
+</script>
+
+<button id="meuBotao">Clique-me</button>
+
+<script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+<script>
+    // Manipulação de evento de clique
+    $("#meuBotao").click(function() {
+        alert("Botão clicado!");
+    });
+</script>
+
+<div id="minhaDiv">Passe o mouse sobre mim</div>
+
+<script>
+    // Manipulação de evento hover
+    $("#minhaDiv").hover(
+        function() {
+            alert("Mouse sobre a div!");
+        },
+        function() {
+            alert("Mouse fora da div!");
+        }
+    );
+</script>
+
+
+<form id="meuForm">
+    <input type="text" name="username" placeholder="Nome de usuário">
+    <input type="password" name="password" placeholder="Senha">
+    <button type="submit">Enviar</button>
+</form>
+
+<script>
+    // Manipulação de evento submit de formulário
+    $("#meuForm").submit(function(event) {
+        event.preventDefault(); // Impede o envio padrão do formulário
+        alert("Formulário enviado!");
+    });
+</script>
+
+
+
+<input type="text" id="meuInput" placeholder="Digite algo">
+
+<script>
+    // Manipulação de evento change de input
+    $("#meuInput").change(function() {
+        alert("Conteúdo do input alterado!");
+    });
+</script>
+
+<button id="mostrar">Mostrar</button>
+<button id="ocultar">Ocultar</button>
+<div id="meuElemento">Texto para mostrar/ocultar</div>
+
+<script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+<script>
+    // Mostrar elemento
+    $("#mostrar").click(function() {
+        $("#meuElemento").show();
+    });
+
+    // Ocultar elemento
+    $("#ocultar").click(function() {
+        $("#meuElemento").hide();
+    });
+</script>
+
+<button id="alternar">Alternar</button>
+<div id="meuElemento">Texto para alternar visibilidade</div>
+
+<script>
+    // Alternar visibilidade do elemento
+    $("#alternar").click(function() {
+        $("#meuElemento").toggle();
+    });
+</script>
+
+<button id="fadeToggle">Fade Toggle</button>
+<div id="meuElemento">Texto para animar (fade)</div>
+
+<script>
+    // Animar com efeito de fade
+    $("#fadeToggle").click(function() {
+        $("#meuElemento").fadeToggle();
+    });
+</script>
+
+</body>
+</html>
